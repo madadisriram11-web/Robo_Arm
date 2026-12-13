@@ -28,6 +28,8 @@ Parts:
 | Tax and Shipping | 6 |  |
 | Total | 44.93 | |
 
+<img width="1493" height="872" alt="image" src="https://github.com/user-attachments/assets/87b4d57f-81cb-4cda-99b3-6523b6a138ab" />
+(schematic)
 
 Connections:
 1) Connect the Base Disk 1 to the 3 cm standoffs and, on top of that, place the base disk that has holes for the servo
@@ -48,3 +50,28 @@ Connections:
 16) Connect the hand U Bracket
 17) Connect the Gear and Gear pieces
 18) Connect the Servo at the End 
+
+Schematic Connection:
+| Part | Connection 1 | Connection 2 | Connection 3 |
+| -- | -- | -- | -- |
+| Battery 1 (+) | Arduino VIN | | |
+| Battery 2 (+) | Servo 1 (+) | Servo 2 (+) | Servo 3 (+) |
+| Battery 1 (-) | GND | | |
+| Battery 2 (-) | GND | | |
+| Servo 1 (+) | Battery 2 | | |
+| Servo 2 (+) | Battery 2 | | |
+| Servo 3 (+) | Battery 2 | | |
+| Servo 1 (-) | GND | | |
+| Servo 2 (-) | GND | | |
+| Servo 3 (-) | GND | | |
+| Servo 1 (PWM) | D3 | | |
+| Servo 2 (PWM) | D5 | | |
+| Servo 3 (PWM) | D6 | | |
+| Joystick 1 (+) | +5V | | |
+| Joystick 2 (+) | +5V | | |
+| Joystick 1 (+) | +5V | | |
+| Joystick 1 (VRX) | A0 | | |
+| Joystick 1 (VRY) | A1 | | |
+| Joystick 2 (VRX) | A2 | | |
+| Joystick 1 (GND) | GND | | |
+| Joystick 2 (GND) | GND | | |
